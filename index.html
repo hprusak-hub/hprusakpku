@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daftar harga scrap IC dan komponen HP HPRUSAKPKU. Hubungi kami melalui WhatsApp.">
+  <title>HPRUSAKPKU | Daftar Harga Scrap IC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Beranda HPRUSAKPKU">
+        <span class="brand-mark">HP</span>
+        <span>
+          <strong id="shop-name">HPRUSAKPKU</strong>
+          <small>DAFTAR HARGA SCRAP IC</small>
+        </span>
+      </a>
+      <a class="header-wa" id="header-wa" href="#" target="_blank" rel="noopener">Hubungi WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="eyebrow">PUSAT INFORMASI HARGA SCRAP</span>
+        <h1>Daftar Harga <span>Scrap IC HP</span></h1>
+        <p>Cek harga berdasarkan grade dengan mudah. Untuk konfirmasi harga dan transaksi, silakan hubungi kami melalui WhatsApp.</p>
+        <a class="primary-button" id="hero-wa" href="#" target="_blank" rel="noopener">Tanya Harga Sekarang <span>→</span></a>
+        <div class="hero-note"><span class="live-dot"></span> Informasi harga dapat berubah sewaktu-waktu</div>
+      </div>
+    </section>
+
+    <section class="container price-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">PRICE LIST</span>
+          <h2>Daftar Harga Terbaru</h2>
+          <p class="muted">Cari grade atau kategori yang ingin Anda lihat.</p>
+        </div>
+        <div class="updated-box">
+          <span>Terakhir diperbarui</span>
+          <strong id="last-updated">Belum ditentukan</strong>
+        </div>
+      </div>
+
+      <div class="search-row">
+        <label class="search-wrap">
+          <span aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="Cari grade, contoh: A+++256..." autocomplete="off">
+        </label>
+        <button id="reset-search" class="secondary-button" type="button">Reset</button>
+      </div>
+
+      <div id="price-list" class="price-list" aria-live="polite"></div>
+      <p id="empty-state" class="empty-state" hidden>Data tidak ditemukan. Coba kata kunci lain.</p>
+      <p class="disclaimer">* Harga pada website merupakan informasi awal dan dapat berubah. Pastikan konfirmasi harga terbaru sebelum melakukan transaksi.</p>
+    </section>
+
+    <section class="contact-section">
+      <div class="container contact-card">
+        <div>
+          <span class="eyebrow">BUTUH INFORMASI?</span>
+          <h2>Hubungi HPRUSAKPKU</h2>
+          <p>Kirim pertanyaan atau konsultasikan scrap IC yang ingin Anda jual.</p>
+        </div>
+        <a class="primary-button" id="contact-wa" href="#" target="_blank" rel="noopener">Chat WhatsApp <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <strong id="footer-shop-name">HPRUSAKPKU</strong>
+      <span>© <span id="year"></span> HPRUSAKPKU. Semua hak dilindungi.</span>
+    </div>
+  </footer>
+
+  <a class="floating-wa" id="floating-wa" href="#" target="_blank" rel="noopener" aria-label="Hubungi melalui WhatsApp">
+    <span class="wa-icon">W</span><span>WhatsApp</span>
+  </a>
+
+  <div class="popup-overlay" id="wa-popup" hidden>
+    <section class="popup-card" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+      <button class="popup-close" id="popup-close" type="button" aria-label="Tutup popup">×</button>
+      <div class="popup-symbol">W</div>
+      <span class="eyebrow">HPRUSAKPKU</span>
+      <h2 id="popup-title">Ada yang ingin ditanyakan?</h2>
+      <p>Hubungi kami melalui WhatsApp untuk konfirmasi harga dan informasi lebih lanjut.</p>
+      <a class="primary-button popup-cta" id="popup-wa" href="#" target="_blank" rel="noopener">Chat Sekarang <span>→</span></a>
+      <button class="popup-later" id="popup-later" type="button">Nanti saja</button>
+    </section>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
